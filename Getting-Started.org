@@ -209,7 +209,7 @@
   by pressing `<Leader>o$` while on the heading. This will also archive any
   child headings. The default location for archived headings is
   <name-of-current-org-file>.org_archive, which can be changed with the
-  `[[https://github.com/nvim-orgmode/orgmode/blob/master/DOCS.md#org_archive_location][org_archive_location]]`
+  [[https://github.com/nvim-orgmode/orgmode/blob/master/DOCS.md#org_archive_location][org_archive_location]]
   option.
 
 * Exporting
