@@ -7,7 +7,7 @@
   Emacs. It has gained wide-spread acclaim (this file itself is an Org-mode file, 
   which is supported by GitHub wikis) and was eventually ported to Neovim.
 
-  1) [[File Syntax]]
+  1) [[#file-syntax][File Syntax]]
   2) [[Basic Customization]]
   3) [[Agenda]]
   4) [[Captures]]
