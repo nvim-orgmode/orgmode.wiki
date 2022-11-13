@@ -8,12 +8,12 @@
   which is supported by GitHub wikis) and was eventually ported to Neovim.
 
   1) [[#file-syntax][File Syntax]]
-  2) [[Basic Customization]]
-  3) [[Agenda]]
-  4) [[Captures]]
-  5) [[Archiving]]
-  6) [[Exporting]]
-  7) [[Further Resources]]
+  2) [[#basic-customization][Basic Customization]]
+  3) [[#agenda][Agenda]]
+  4) [[#captures][Captures]]
+  5) [[#archiving][Archiving]]
+  6) [[#exporting][Exporting]]
+  7) [[#further-resources][Further Resources]]
 
   To get the hang of it, we will create an org file in which we will keep all
   the repositories we want to check out in the future. First, let's create an
@@ -93,11 +93,11 @@
    #+end_src
 
    - =KEYWORD=, if present, turns the heading into a TODO item. By default this
-     can be =TODO= or =DONE= (see the [[Basic Customization][Customization]] section to change this).
-   - =PRIORITY= sets a priority level to be used in the [[Agenda]].
+     can be =TODO= or =DONE= (see the [[#basic-customization][Customization]] section to change this).
+   - =PRIORITY= sets a priority level to be used in the [[#agenda][Agenda]].
    - =TITLE= is the main body of the heading.
    - =TAGS= is a colon surrounded and delimited list of tags used in searching
-     in the [[Agenda]].
+     in the [[#agenda][Agenda]].
 
    Headings (usually with a =KEYWORD=) can also have deadlines, and/or be
    scheduled with timestamps (e.g. <2022-12-31>) [TODO: explain the difference
