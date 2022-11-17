@@ -132,14 +132,14 @@
    their actual website:
 
    #+begin_src
-   * [https://github.com/akinsho/org-bullets.nvim][org-bullets.nvim]       :org:
+   * [[https://github.com/akinsho/org-bullets.nvim][org-bullets.nvim]]     :org:
    ** Synopsis
       This plugin is a clone of org-bullets. It replaces the asterisks in org
       syntax with unicode characters.
-   * [[https://github.com/dhruvasagar/vim-table-mode][vim-table-mode]      :org:
+   * [[https://github.com/dhruvasagar/vim-table-mode][vim-table-mode]]     :org:
    ** TODO Synopsis
       SCHEDULED: <YYYY-MM-DD>
-   * [[https://github.com/nvim-lua/plenary.nvim][plenary]                  :lua:
+   * [[https://github.com/nvim-lua/plenary.nvim][plenary]]                 :lua:
    ** TODO [#A] Synopsis
       DEADLINE: <YYYY-MM-DD>
    #+end_src
