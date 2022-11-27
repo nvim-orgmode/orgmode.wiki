@@ -214,7 +214,7 @@
 
 * Exporting
 
-  [TODO]
+  In case you want to preview you, you can export your .org file to e.g., html with pandoc, see the [[doc][https://github.com/nvim-orgmode/orgmode/blob/master/DOCS.md#org_export].
 
 * Further Resources
 
