@@ -411,6 +411,7 @@
    - [ ] orgtbl-to-texinfo
    - [ ] orgtbl-to-tsv
    - [ ] orgtbl-to-unicode
+   - [X] outline-up-heading
 ```
 * Nvim org commands (not in Emacs)
 ```org
@@ -419,7 +420,6 @@
   - org_timestamp_up
   - org_change_date
   - org_todo_prev
-  - outline_up_heading
   - org_clock_goto
   - org_show_help
   - org_edit_src_abort
