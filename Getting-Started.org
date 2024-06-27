@@ -1,4 +1,4 @@
-#+title: nvim-orgmode Tutorial
+#+title: nvim-orgmode Tutorial1
 #+author: nvim-orgmode Team
 
 * Overview
