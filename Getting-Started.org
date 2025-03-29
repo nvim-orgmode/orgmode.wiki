@@ -180,7 +180,7 @@
   To quickly save thoughts, ideas or other things that come up regularly in your
   day without interrupting your current task, Org-mode offers you so-called
   captures. They can conveniently opened in any Vim buffer with `<Leader>oc`.
-  Here we are presented with a list of availabe capture templates.
+  Here we are presented with a list of available capture templates.
 
   To aid us in our endeavour of saving interesting repos, let's create a custom
   capture that saves us from manually adding them to the `repos.org` file. We
